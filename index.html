@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shin Kobayashi</title>
+<meta name="description" content="Shin Kobayashiのポートフォリオ。SkyShare、Syncle、Atlas、UniThread、Seatly、Memoriaなど10のプロダクトを紹介しています。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 22a10 10 0 0 1 20 0z' fill='%23ffb23e'/%3E%3Cpath d='M1 22h30' stroke='%2316181d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<!-- JSが動くときだけカードを隠す。動かない環境では最初から全部見える -->
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#products">プロダクトへ移動</a>
+
+<header class="top wrap">
+  <a class="brand" href="#top">Shin Kobayashi</a>
+  <nav aria-label="メイン">
+    <a href="#products">プロダクト</a>
+    <a href="#skills">技術</a>
+    <a href="#links">リンク</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Shin Kobayashi</h1>
+      <p>東京を拠点に、モバイルアプリとWebサービスを画面からAPIまで開発しています。</p>
+    </div>
+    <svg class="line" viewBox="0 0 1200 310" role="img" aria-label="一本の線でつながった、日の出、道と地図のピン、椅子、東京の街並み、吹き出しのイラスト">
+      <g class="spots">
+        <path d="M60 290a70 70 0 0 1 140 0z" fill="#ffb23e"/>
+        <path d="M370 170C340 130 335 80 370 80s30 50 0 90z" fill="#3a7d7e"/>
+        <path d="M578 190h74v22h-74z" fill="#a8714c"/>
+        <path d="M800 290c35-60 45-130 48-210 3 80 13 150 48 210h-22c-6-22-46-22-52 0z" fill="#e5533d"/>
+        <path d="M1050 250c-40-15-50-120 35-125 95-3 100 125 5 130-10 1-20 0-25-1l-25 36z" fill="#f3a6b8"/>
+      </g>
+      <path class="stroke" pathLength="1" d="M0 290H60A70 70 0 0 1 200 290H270C330 290 360 250 310 230S300 180 370 170C340 130 335 80 370 80S400 130 370 170C400 200 440 290 480 290H548L560 110Q568 100 576 110L580 212H652L660 290H720V210H762V160H800V290C835 230 845 160 848 80 851 160 861 230 896 290V190H940V230H980V290H1040L1050 250C1010 235 1000 130 1085 125 1180 122 1185 250 1090 255 1080 256 1070 255 1065 254L1040 290H1200"/>
+    </svg>
+  </section>
+
+  <section id="products" class="products wrap" aria-labelledby="products-title">
+    <h2 id="products-title">プロダクト</h2>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="早朝、昼、夕方、夜の4つの空を並べたイラスト">
+          <defs>
+            <linearGradient id="s1" x2="0" y2="1"><stop stop-color="#7f9fd6"/><stop offset="1" stop-color="#ffd2a6"/></linearGradient>
+            <linearGradient id="s2" x2="0" y2="1"><stop stop-color="#3b8eea"/><stop offset="1" stop-color="#b5dcfb"/></linearGradient>
+            <linearGradient id="s3" x2="0" y2="1"><stop stop-color="#7a4a8c"/><stop offset="1" stop-color="#ff8f4f"/></linearGradient>
+            <linearGradient id="s4" x2="0" y2="1"><stop stop-color="#0d1836"/><stop offset="1" stop-color="#2c4680"/></linearGradient>
+          </defs>
+          <path fill="url(#s1)" d="M0 0h160v520H0z"/><path fill="url(#s2)" d="M160 0h160v520H160z"/>
+          <path fill="url(#s3)" d="M320 0h160v520H320z"/><path fill="url(#s4)" d="M480 0h160v520H480z"/>
+          <path d="M32 404a48 48 0 0 1 96 0z" fill="#fff3d6"/>
+          <circle cx="262" cy="130" r="32" fill="#fff6cf"/>
+          <path d="M184 250a22 22 0 0 1 12-41 34 34 0 0 1 62-6 25 25 0 0 1 32 47z" fill="#fff"/>
+          <circle cx="400" cy="342" r="44" fill="#ffd98a"/>
+          <path d="M320 300h92a11 11 0 0 1 0 22h-92zM480 236h-74a9 9 0 0 0 0 18h74z" fill="#5f3972" opacity=".55"/>
+          <path d="M584 108a38 38 0 1 0 24 62 44 44 0 0 1-24-62z" fill="#fff3c4"/>
+          <g fill="#fff"><circle cx="512" cy="90" r="3"/><circle cx="540" cy="236" r="2.5"/><circle cx="610" cy="262" r="3"/><circle cx="508" cy="310" r="2.5"/><circle cx="576" cy="338" r="2"/><circle cx="528" cy="168" r="2"/></g>
+          <path d="M0 404q80-30 160 0v116H0z" fill="#51668f"/><path d="M160 404q80 24 160-6v122H160z" fill="#2f7d5b"/>
+          <path d="M320 398q80-30 160 8v114H320z" fill="#43264f"/><path d="M480 406q80 20 160-14v128H480z" fill="#070d20"/>
+          <g fill="#fff" font-size="28" font-weight="700" text-anchor="middle"><text x="80" y="478">早朝</text><text x="240" y="478">昼</text><text x="400" y="478">夕方</text><text x="560" y="478">夜</text></g>
+        </svg>
+        <div class="body">
+          <h3>SkyShare <span class="status">開発中</span></h3>
+          <p class="lead">1日4つの時間帯の空を、写真で共有するSNS</p>
+          <p>早朝・昼・夕方・夜。投稿できる時間を絞ることで、離れた場所にいる人どうしが同じ時間の空を見せ合えます。</p>
+          <ul>
+            <li>撮影地の日の出・日の入りをサーバーで計算し、投稿できる時間帯を判定</li>
+            <li>Google / Xログインと、リフレッシュトークンによる認証</li>
+            <li>署名付きURLで、画像をストレージへ直接アップロード</li>
+          </ul>
+          <p class="tech">Go、Gin、PostgreSQL、React Native、Expo、Cloudflare R2</p>
+          <a class="more" href="https://github.com/shin31500929/SkyShare">GitHubで見る<span class="vh">（SkyShare）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="3つの候補日に対する4人の参加可否を並べ、全員が参加できる候補2に決まった表">
+          <path fill="#f9c3dc" d="M0 0h640v520H0z"/>
+          <g transform="translate(57.6 46.8) scale(0.82)"><rect x="44" y="64" width="568" height="406" rx="24" fill="#e59abf"/>
+          <rect x="36" y="52" width="568" height="406" rx="24" fill="#fff"/>
+          <path d="M60 52h520a24 24 0 0 1 24 24v52H36V76a24 24 0 0 1 24-24z" fill="#211e4d"/>
+          <rect x="310" y="36" width="124" height="448" rx="22" fill="#fde1ee" stroke="#d63384" stroke-width="5"/>
+          <g font-size="28" font-weight="700" text-anchor="middle"><text x="238" y="100" fill="#fff">候補1</text><text x="372" y="100" fill="#a01b5c">候補2</text><text x="506" y="100" fill="#fff">候補3</text></g>
+          <g><circle cx="108" cy="163" r="11" fill="#f184b7"/><path d="M86 194a22 20 0 0 1 44 0z" fill="#f184b7"/><circle cx="238" cy="172" r="17" fill="none" stroke="#d63384" stroke-width="8"/><circle cx="372" cy="172" r="17" fill="none" stroke="#d63384" stroke-width="8"/><path d="m493 159 26 26m0-26-26 26" stroke="#a9a7bd" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="108" cy="227" r="11" fill="#ffb23e"/><path d="M86 258a22 20 0 0 1 44 0z" fill="#ffb23e"/><circle cx="238" cy="236" r="17" fill="none" stroke="#d63384" stroke-width="8"/><circle cx="372" cy="236" r="17" fill="none" stroke="#d63384" stroke-width="8"/><path d="m493 223 26 26m0-26-26 26" stroke="#a9a7bd" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="108" cy="291" r="11" fill="#6fb7e8"/><path d="M86 322a22 20 0 0 1 44 0z" fill="#6fb7e8"/><path d="m225 287 26 26m0-26-26 26" stroke="#a9a7bd" stroke-width="8" stroke-linecap="round"/><circle cx="372" cy="300" r="17" fill="none" stroke="#d63384" stroke-width="8"/><circle cx="506" cy="300" r="17" fill="none" stroke="#d63384" stroke-width="8"/>
+          <circle cx="108" cy="355" r="11" fill="#8fcf9d"/><path d="M86 386a22 20 0 0 1 44 0z" fill="#8fcf9d"/><circle cx="238" cy="364" r="17" fill="none" stroke="#d63384" stroke-width="8"/><circle cx="372" cy="364" r="17" fill="none" stroke="#d63384" stroke-width="8"/><path d="m493 351 26 26m0-26-26 26" stroke="#a9a7bd" stroke-width="8" stroke-linecap="round"/></g>
+          <rect x="318" y="412" width="108" height="50" rx="25" fill="#d63384"/><text x="372" y="446" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">決定</text></g>
+        </svg>
+        <div class="body">
+          <h3>Syncle <span class="status team">チーム開発</span></h3>
+          <p class="lead">対面活動の日程調整から通知までを自動化するアプリ</p>
+          <p>候補日への回答を集め、決まった予定を公開して知らせるまでを1つにまとめた、サークルの運営メンバー向けのアプリです。</p>
+          <ul>
+            <li>各候補日の参加可否を集めて、開催日を調整</li>
+            <li>受付開始や当日の案内をDiscordへ自動で投稿し、決まった予定はGoogleカレンダーに登録</li>
+            <li>活動一覧・詳細と日程調整のAPI、受付開始のDiscord投稿などを担当</li>
+          </ul>
+          <p class="tech">Python、FastAPI、TypeScript、React Router、Cloudflare Workers、D1</p>
+          <a class="more" href="https://github.com/Peach-Tech0927/circle_battle_stage_2026_team_a">GitHubで見る<span class="vh">（Syncle）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="山あいの道に走行ルートと写真のピンが記録されているイラスト">
+          <defs>
+            <linearGradient id="a1" x2="0" y2="1"><stop stop-color="#8fc7cf"/><stop offset="1" stop-color="#fdeccb"/></linearGradient>
+            <linearGradient id="a2" x2="0" y2="1"><stop stop-color="#4b9390"/><stop offset="1" stop-color="#2f6b6c"/></linearGradient>
+          </defs>
+          <path fill="url(#a1)" d="M0 0h640v520H0z"/>
+          <circle cx="486" cy="108" r="40" fill="#fff8e2"/>
+          <path d="M0 222 112 124l70 58 92-92 120 112 84-56 162 100v90H0z" fill="#9cc4c0"/>
+          <path d="m274 90 120 112 20 46H300z" fill="#85b2af"/>
+          <path d="M0 262q160-84 330-18t310-34v160H0z" fill="#69a5a1"/>
+          <path d="M0 330q190-90 360-20t280-30v240H0z" fill="url(#a2)"/>
+          <path d="M0 440q120-60 250-10t390 0v90H0z" fill="#245657"/>
+          <path d="M196 520C260 440 560 450 500 380S220 362 270 312s120-28 130-58l14 0c0 44-84 44-96 64-20 34 250 10 276 74s-180 70-218 128z" fill="#26343a"/>
+          <path d="M278 520C330 444 590 450 546 386S240 366 292 316s108-24 116-62" fill="none" stroke="#ff9a3d" stroke-width="8" stroke-linecap="round"/>
+          <g id="pins">
+            <g transform="translate(408 250)"><path d="M0 0-14-20h-30v-72h88v72H14z" fill="#fff"/><path d="M-36-84h72v56h-72z" fill="#8fc7cf"/><path d="m-36-28 26-34 18 18 12-12 16 28z" fill="#3a7d7e"/></g>
+            <g transform="translate(280 336)"><path d="M0 0-14-20h-30v-72h88v72H14z" fill="#fff"/><path d="M-36-84h72v56h-72z" fill="#fdd9a0"/><path d="M-18-28a18 18 0 0 1 36 0z" fill="#e65100"/></g>
+            <g transform="translate(548 408)"><path d="M0 0-14-20h-30v-72h88v72H14z" fill="#fff"/><path d="M-36-84h72v56h-72z" fill="#b5dcfb"/><path d="M-36-46q18-12 36 0t36 0v18h-72z" fill="#1f5fbf"/></g>
+          </g>
+          <circle cx="408" cy="254" r="9" fill="#fff"/><circle cx="280" cy="338" r="9" fill="#fff"/><circle cx="550" cy="408" r="9" fill="#fff"/>
+        </svg>
+        <div class="body">
+          <h3>Atlas <span class="status team">チーム開発</span> <span class="status">開発中</span></h3>
+          <p class="lead">走った道も思い出に残す、ツーリングとドライブの記録SNS</p>
+          <p>どこへ行き、どのルートを走り、どこで写真を撮ったか。移動そのものを1つの投稿として残せます。</p>
+          <ul>
+            <li>GPSで走行ルートを記録し、地図と写真を1つの記録にまとめる</li>
+            <li>バックグラウンドでの位置記録と、オフライン地図に対応</li>
+            <li>画面遷移の土台、投稿タイムライン、画像アップロード、記録機能のAPI接続などを担当</li>
+          </ul>
+          <p class="tech">TypeScript、React Native、Expo、NestJS、PostgreSQL</p>
+          <a class="more" href="https://github.com/shin31500929/Atlas">GitHubで見る<span class="vh">（Atlas）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="講義についての質問と、それに対する2件の返信がスレッドに並ぶ画面のイラスト">
+          <path fill="#178a97" d="M0 0h640v520H0z"/>
+          <path d="M0 0h640v86H0z" fill="#0b737f"/>
+          <g transform="translate(45 6) scale(.86)"><path d="m88 18 46 20-46 20-46-20z" fill="#fff"/><path d="M62 50v16q26 14 52 0V50l-26 11z" fill="#dcf5f7"/><path d="M130 40v28" stroke="#ffb23e" stroke-width="5" stroke-linecap="round"/>
+          <rect x="176" y="22" width="408" height="42" rx="21" fill="#fff"/><circle cx="204" cy="41" r="9" fill="none" stroke="#178a97" stroke-width="4"/><path d="m211 48 8 8" stroke="#178a97" stroke-width="4" stroke-linecap="round"/><text x="232" y="52" font-size="25" fill="#48666a">講義を検索</text></g>
+          <g transform="translate(38.4 31.2) scale(0.88)"><path d="M76 236v232M76 296h60M76 440h60" fill="none" stroke="#9fdde4" stroke-width="6" stroke-linecap="round"/>
+          <g transform="translate(48 118)"><rect x="6" y="9" width="536" height="112" rx="18" fill="#075a64"/><rect width="536" height="112" rx="18" fill="#fff"/><path d="M18 0h2v112h-2a18 18 0 0 1-18-18V18A18 18 0 0 1 18 0z" fill="#ffb23e"/><text x="42" y="46" font-size="28" font-weight="700" fill="#25464a">期末レポートの書き方は？</text><circle cx="56" cy="80" r="14" fill="#ffb23e"/><text x="82" y="89" font-size="25" fill="#48666a">3年生からの質問</text></g>
+          <g transform="translate(128 246)"><rect x="6" y="9" width="456" height="112" rx="18" fill="#075a64"/><rect width="456" height="112" rx="18" fill="#fff"/><path d="M18 0h2v112h-2a18 18 0 0 1-18-18V18A18 18 0 0 1 18 0z" fill="#32a7b4"/><text x="42" y="46" font-size="28" font-weight="700" fill="#25464a">参考文献は3つ以上必要</text><circle cx="56" cy="80" r="14" fill="#32a7b4"/><text x="82" y="89" font-size="25" fill="#48666a">去年受けた人の返信</text></g>
+          <g transform="translate(128 374)"><rect x="6" y="9" width="456" height="112" rx="18" fill="#075a64"/><rect width="456" height="112" rx="18" fill="#fff"/><path d="M18 0h2v112h-2a18 18 0 0 1-18-18V18A18 18 0 0 1 18 0z" fill="#f2857a"/><text x="42" y="46" font-size="28" font-weight="700" fill="#25464a">第5回の資料が役立つ</text><circle cx="56" cy="80" r="14" fill="#f2857a"/><text x="82" y="89" font-size="25" fill="#48666a">同じ講義の人の返信</text></g></g>
+        </svg>
+        <div class="body">
+          <h3>UniThread <span class="status team">チーム開発</span></h3>
+          <p class="lead">大学の講義ごとにスレッドを立てて、情報を共有できるWebアプリ</p>
+          <p>友人の有無や就活などの事情に左右されず、誰もが講義の情報を得られるようにしたいという思いから生まれました。</p>
+          <ul>
+            <li>学部、学科、講義の順にたどって、スレッドを立てたり投稿したりできる</li>
+            <li>スレッドとは別に、学びをまとめる記事の投稿機能も用意</li>
+            <li>ヘッダー、学部・学科カードと画面遷移、検索バー、レスポンシブ対応などを担当</li>
+          </ul>
+          <p class="tech">TypeScript、Next.js、Prisma、Supabase、Clerk、MUI</p>
+          <a class="more" href="https://github.com/momo-41/UniThread">GitHubで見る<span class="vh">（UniThread）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="六角形のマスを3つの陣営が取り合う盤面のイラスト">
+          <defs>
+            <g id="hex"><path d="m0-58 50 29v58L0 58l-50-29v-58z" transform="translate(0 12)" fill="#10182b"/><path d="m0-58 50 29v58L0 58l-50-29v-58z"/><path d="m0-58 50 29-5 3L0-52l-45 26-5-3z" fill="#fff" opacity=".35"/></g>
+            <g id="flag"><path d="M-16-44v66" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M-13-42q16-10 30 0t22 0v28q-8 8-22 0t-30 0z" fill="#fff"/></g>
+            <g id="city" fill="#fff" opacity=".75"><path d="M-26 22V-6h14v28zM-8 22v-46H8v46zM12 22V4h14v18z"/></g>
+          </defs>
+          <path fill="#233250" d="M0 0h640v520H0z"/>
+          <g fill="#3a4b70"><use href="#hex" x="60" y="80"/><use href="#hex" x="580" y="80"/><use href="#hex" x="8" y="170"/><use href="#hex" x="632" y="170"/><use href="#hex" x="60" y="440"/><use href="#hex" x="580" y="440"/><use href="#hex" x="8" y="350"/><use href="#hex" x="632" y="350"/></g>
+          <g fill="#e5533d"><use href="#hex" x="164" y="80"/><use href="#hex" x="112" y="170"/><use href="#hex" x="216" y="170"/><use href="#hex" x="60" y="260"/><use href="#hex" x="164" y="260"/><use href="#hex" x="268" y="80"/></g>
+          <g fill="#f2b53a"><use href="#hex" x="372" y="80"/><use href="#hex" x="476" y="80"/><use href="#hex" x="424" y="170"/><use href="#hex" x="528" y="170"/><use href="#hex" x="580" y="260"/><use href="#hex" x="320" y="170"/></g>
+          <g fill="#3f8fd2"><use href="#hex" x="268" y="260"/><use href="#hex" x="372" y="260"/><use href="#hex" x="476" y="260"/><use href="#hex" x="112" y="350"/><use href="#hex" x="216" y="350"/><use href="#hex" x="320" y="350"/><use href="#hex" x="424" y="350"/><use href="#hex" x="528" y="350"/><use href="#hex" x="164" y="440"/><use href="#hex" x="268" y="440"/><use href="#hex" x="372" y="440"/><use href="#hex" x="476" y="440"/></g>
+          <use href="#flag" x="112" y="182"/><use href="#flag" x="476" y="92"/><use href="#flag" x="320" y="362"/>
+          <use href="#city" x="268" y="82"/><use href="#city" x="164" y="262"/><use href="#city" x="528" y="172"/><use href="#city" x="476" y="262"/><use href="#city" x="216" y="352"/><use href="#city" x="372" y="442"/>
+        </svg>
+        <div class="body">
+          <h3>TOKYO DOMINION <span class="status team">チーム開発</span> <span class="status">開発中</span></h3>
+          <p class="lead">東京の自治体どうしが競い合う、ターン制の領土拡大ゲーム</p>
+          <p>経済、産業、治安など、自治体ごとに異なる数値を持たせた架空の戦略シミュレーションです。スマートフォンの横画面で遊ぶことを想定しています。</p>
+          <ul>
+            <li>タイトルからゲーム画面への遷移、ターン進行、自治体情報の表示を実装</li>
+            <li>自治体データをJSONで管理し、読み込み時に値の範囲やIDの重複を検証</li>
+            <li>Godotでの試作を経て、Unity 6へ移行</li>
+          </ul>
+          <p class="tech">C#、Unity 6、Godot</p>
+          <a class="more" href="https://github.com/shin31500929/TokyoDominion">GitHubで見る<span class="vh">（TOKYO DOMINION）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="カフェの座席図。空席は緑、利用中は赤、離席中は黄色で示されている">
+          <defs>
+            <g id="table"><circle cx="6" cy="8" r="50" fill="#d9c8b6"/><circle r="50" fill="#a8714c"/><circle r="42" fill="#b98259"/></g>
+            <g id="cup"><circle r="15" fill="#fff"/><circle r="10" fill="#4e382a"/></g>
+            <rect id="seat" x="-27" y="-27" width="54" height="54" rx="15"/>
+          </defs>
+          <path fill="#f0e4d6" d="M0 0h640v520H0z"/>
+          <path d="M0 0h640v74H0z" fill="#6b4f3d"/><path d="M0 74h640v12H0z" fill="#4e382a"/>
+          <g fill="#e9d9c8"><circle cx="90" cy="38" r="17"/><circle cx="140" cy="38" r="17"/><path d="M470 18h110v40H470z"/></g>
+          <g transform="translate(49 44) scale(.84)">
+          <use href="#table" x="140" y="190"/><use href="#table" x="330" y="190"/><use href="#table" x="520" y="190"/>
+          <use href="#table" x="235" y="345"/><use href="#table" x="425" y="345"/>
+          <g fill="#2e9d5b"><use href="#seat" x="58" y="190"/><use href="#seat" x="222" y="190"/><use href="#seat" x="438" y="190"/><use href="#seat" x="507" y="345"/><use href="#seat" x="153" y="345"/></g>
+          <g fill="#c8443a"><use href="#seat" x="330" y="108"/><use href="#seat" x="602" y="190"/><use href="#seat" x="235" y="427"/></g>
+          <g fill="#e0a526"><use href="#seat" x="330" y="272"/><use href="#seat" x="425" y="427"/></g>
+          <use href="#cup" x="330" y="172"/><use href="#cup" x="542" y="192"/><use href="#cup" x="238" y="366"/><use href="#cup" x="425" y="366"/><use href="#cup" x="330" y="212"/>
+          </g>
+          <path d="M0 466h640v54H0z" fill="#fff"/>
+          <g font-size="26" font-weight="700" fill="#2f2a25"><circle cx="76" cy="493" r="11" fill="#2e9d5b"/><text x="98" y="502">空席</text><circle cx="256" cy="493" r="11" fill="#c8443a"/><text x="278" y="502">利用中</text><circle cx="456" cy="493" r="11" fill="#e0a526"/><text x="478" y="502">離席中</text></g>
+        </svg>
+        <div class="body">
+          <h3>Seatly</h3>
+          <p class="lead">カフェの「いま空いている席」がわかる、座席利用の管理システム</p>
+          <p>店内のQRコードから入って席を選ぶだけ。離席中の席も見えるので、お客さまも店員も店内の状況をつかめます。</p>
+          <ul>
+            <li>座席の状態をSocket.IOで全員の画面へリアルタイムに反映</li>
+            <li>利用は2時間、離席は30分まで。終了が近づくと通知し、時間が来たら席を自動で解放</li>
+            <li>お客さま、店員、管理者それぞれの画面を用意</li>
+          </ul>
+          <p class="tech">TypeScript、React、Express、Socket.IO、Prisma、SQLite</p>
+          <a class="more" href="https://github.com/shin31500929/Seatly">GitHubで見る<span class="vh">（Seatly）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="思い出の写真が花のように集まって、一つの花束になっているイラスト">
+          <path fill="#f3c74f" d="M0 0h640v520H0z"/>
+          <path d="M0 446h640v74H0z" fill="#dda52d"/>
+          <path d="M128 232 320 300l192-68-128 236H256z" fill="#e9dcc4"/>
+          <g transform="translate(182 130) scale(1)" fill="#e8675c"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(276 50) scale(0.9)" fill="#f6a0b4"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(364 50) scale(1)" fill="#e8675c"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(458 130) scale(1)" fill="#f6a0b4"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(138 226) scale(1)" fill="#f6a0b4"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(502 228) scale(1)" fill="#e8675c"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(168 286) scale(0.9)" fill="#e8675c"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g><g transform="translate(472 288) scale(0.9)" fill="#f6a0b4"><circle cy="-13" r="11"/><circle cx="12" cy="-4" r="11"/><circle cx="8" cy="10" r="11"/><circle cx="-8" cy="10" r="11"/><circle cx="-12" cy="-4" r="11"/><circle r="8" fill="#ffe9a8"/></g>
+          <g transform="translate(236 116) rotate(-6)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#8ecbe8" d="M-34-34h68v68h-68z"/><circle cx="14" cy="-14" r="9" fill="#fff3c4"/><path d="M-34 34V14l20-22 18 18 10-8 20 18v14z" fill="#3a7d6a"/></g>
+          <g transform="translate(320 102) rotate(3)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#ffb27a" d="M-34-34h68v68h-68z"/><path d="M-18 12a18 18 0 0 1 36 0z" fill="#fff0c9"/><path d="M-34 12h68v22h-68z" fill="#33608f"/></g>
+          <g transform="translate(404 116) rotate(7)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#f7e3b5" d="M-34-34h68v68h-68z"/><circle cx="-13" cy="-4" r="10" fill="#6b4130"/><circle cx="13" cy="-4" r="10" fill="#33272a"/><path d="M-32 34a19 22 0 0 1 38 0z" fill="#d2533f"/><path d="M-6 34a19 22 0 0 1 38 0z" fill="#3d73b8"/></g>
+          <g transform="translate(192 196) rotate(-4)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#f7e3b5" d="M-34-34h68v68h-68z"/><circle cx="-13" cy="-4" r="10" fill="#6b4130"/><circle cx="13" cy="-4" r="10" fill="#33272a"/><path d="M-32 34a19 22 0 0 1 38 0z" fill="#d2533f"/><path d="M-6 34a19 22 0 0 1 38 0z" fill="#3d73b8"/></g>
+          <g transform="translate(278 188) rotate(4)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#31407c" d="M-34-34h68v68h-68z"/><path d="M0-6v-18M0-6l16-9M0-6l16 8M0-6v18M0-6l-16 8M0-6l-16-9" stroke="#ffd75e" stroke-width="5" stroke-linecap="round"/><path d="M-34 34V24q34-14 68 0v10z" fill="#1b2450"/></g>
+          <g transform="translate(364 190) rotate(-5)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#8ecbe8" d="M-34-34h68v68h-68z"/><circle cx="14" cy="-14" r="9" fill="#fff3c4"/><path d="M-34 34V14l20-22 18 18 10-8 20 18v14z" fill="#3a7d6a"/></g>
+          <g transform="translate(448 198) rotate(6)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#ffb27a" d="M-34-34h68v68h-68z"/><path d="M-18 12a18 18 0 0 1 36 0z" fill="#fff0c9"/><path d="M-34 12h68v22h-68z" fill="#33608f"/></g>
+          <g transform="translate(236 274) rotate(5)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#ffb27a" d="M-34-34h68v68h-68z"/><path d="M-18 12a18 18 0 0 1 36 0z" fill="#fff0c9"/><path d="M-34 12h68v22h-68z" fill="#33608f"/></g>
+          <g transform="translate(320 272) rotate(-3)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#f7e3b5" d="M-34-34h68v68h-68z"/><circle cx="-13" cy="-4" r="10" fill="#6b4130"/><circle cx="13" cy="-4" r="10" fill="#33272a"/><path d="M-32 34a19 22 0 0 1 38 0z" fill="#d2533f"/><path d="M-6 34a19 22 0 0 1 38 0z" fill="#3d73b8"/></g>
+          <g transform="translate(404 274) rotate(-6)"><rect x="-38" y="-35" width="82" height="82" rx="4" fill="#a8741a" opacity=".45"/><rect x="-41" y="-41" width="82" height="82" rx="4" fill="#fff"/><path fill="#31407c" d="M-34-34h68v68h-68z"/><path d="M0-6v-18M0-6l16-9M0-6l16 8M0-6v18M0-6l-16 8M0-6l-16-9" stroke="#ffd75e" stroke-width="5" stroke-linecap="round"/><path d="M-34 34V24q34-14 68 0v10z" fill="#1b2450"/></g>
+          <path d="M116 262q96 62 204 66L264 476h-32z" fill="#fffaf0"/><path d="M524 262q-96 62-204 66l56 148h32z" fill="#f1e6d1"/><path d="M320 328 256 476h128z" fill="#fff"/>
+          <path d="M214 404h212l-12 30H226z" fill="#c8443a"/><path d="M320 418q-70-46-76-8 0 34 76 8 70-46 76-8 0 34-76 8z" fill="#e8675c"/><path d="m314 420-34 68 24-8 14-52 20 56 22 4-34-68z" fill="#c8443a"/><circle cx="320" cy="418" r="13" fill="#a5322a"/>
+        </svg>
+        <div class="body">
+          <h3>Memoria</h3>
+          <p class="lead">仲間との思い出を、一冊のアルバムに残すWebサービス</p>
+          <p>写真とメッセージでアルバムをつくり、招待した人と一緒に見られます。最後のページでは、みんなの写真が一つの花束になります。</p>
+          <ul>
+            <li>写真が増えるほど花が写真に置き換わる花束。画像として保存できる</li>
+            <li>招待コードで参加し、アルバムごとに編集できる人と見るだけの人を分けて管理</li>
+            <li>本のようにめくれるアルバムを、PDFでも保存できる</li>
+          </ul>
+          <p class="tech">Go、Gin、PostgreSQL、TypeScript、React、Cloudflare R2</p>
+          <a class="more" href="https://github.com/shin31500929/Memoria">GitHubで見る<span class="vh">（Memoria）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="おにぎりのバーコードをスマートフォンで読み取っているイラスト">
+          <path fill="#e4d4ff" d="M0 0h640v520H0z"/>
+          <path d="M0 374h640v146H0z" fill="#b48af0"/><path d="M0 374h640v14H0z" fill="#9a69e0"/>
+          <g transform="translate(51.2 41.6) scale(0.84)"><path d="M62 414q130 34 270 0v22q-140 24-270 0z" fill="#8a58d3"/>
+          <path d="M186 126q22-18 44 0 22 18 108 232 18 62-44 66H112q-62-4-44-66Q164 144 186 126z" fill="#fff"/>
+          <path d="M230 126q22 18 108 232 18 62-44 66h-34q52-12 36-66Q244 190 212 118q10 0 18 8z" fill="#e9e2f5"/>
+          <path d="M122 306h172v118H122z" fill="#23303a"/><path d="M122 306h172v10H122z" fill="#3b4c58"/>
+          <g transform="translate(138 332)"><rect width="140" height="72" rx="6" fill="#fff"/><g transform="translate(2 0) scale(.88 1)"><path d="M8 10h5v52h-5zM18 10h3v52h-3zM26 10h8v52h-8zM39 10h3v52h-3zM47 10h4v52h-4zM56 10h9v52h-9zM70 10h3v52h-3zM78 10h5v52h-5zM88 10h3v52h-3zM96 10h8v52h-8zM109 10h4v52h-4zM118 10h3v52h-3zM126 10h7v52h-7zM138 10h3v52h-3zM146 10h5v52h-5z" fill="#1b1626"/></g></g>
+          <g transform="rotate(8 468 260)">
+            <rect x="366" y="62" width="220" height="412" rx="34" fill="#5d16a8"/><rect x="356" y="56" width="220" height="412" rx="34" fill="#211336"/><rect x="368" y="68" width="196" height="388" rx="24" fill="#fff"/>
+            <path d="M392 68h148a24 24 0 0 1 24 24v38H368V92a24 24 0 0 1 24-24z" fill="#8900ff"/><text x="466" y="112" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">ももPay</text>
+            <rect x="386" y="152" width="160" height="136" rx="12" fill="#efe6fb"/><path d="M396 186h5v68h-5zM406 186h3v68h-3zM414 186h8v68h-8zM427 186h3v68h-3zM435 186h4v68h-4zM444 186h9v68h-9zM458 186h3v68h-3zM466 186h5v68h-5zM476 186h3v68h-3zM484 186h8v68h-8zM497 186h4v68h-4zM506 186h3v68h-3zM514 186h7v68h-7zM526 186h3v68h-3zM534 186h5v68h-5z" fill="#1b1626"/>
+            <path d="M378 220h176" stroke="#ff3d9a" stroke-width="6" stroke-linecap="round"/>
+            <path d="M392 320h92M392 350h62M508 320h32" stroke="#cbb6ea" stroke-width="10" stroke-linecap="round"/>
+            <rect x="386" y="384" width="160" height="52" rx="26" fill="#ff69b4"/><text x="466" y="419" font-size="26" font-weight="700" fill="#2a0c33" text-anchor="middle">購入へ</text>
+          </g></g>
+        </svg>
+        <div class="body">
+          <h3>ももPay <span class="status team">チーム開発</span> <span class="status">開発中</span></h3>
+          <p class="lead">商品のバーコードを自分のスマホで読み取り、レジに並ばず買える決済アプリ</p>
+          <p>昼休みに混み合う学内コンビニの行列をなくしたい、というアイデアから始まりました。学習を目的としたプロダクトです。</p>
+          <ul>
+            <li>バーコードを読み取ってカートに入れ、Stripeで決済</li>
+            <li>スタッフ向けに商品登録と在庫管理の画面を用意。在庫は支払いが確定した時点で減る</li>
+            <li>バーコード読み取り、商品登録、在庫管理の画面などを担当</li>
+          </ul>
+          <p class="tech">TypeScript、React、Go、Gin、PostgreSQL、Supabase、Stripe</p>
+          <a class="more" href="https://github.com/peachtech-momopay/momo-Pay">GitHubで見る<span class="vh">（ももPay）</span></a>
+          <a class="sub" href="https://qiita.com/shin1770094/items/e00e290ed4392f0050d3">開発記録をQiitaで読む</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="「君が好き」は愛情表現、「好きって言って」は愛情の要求、「好きな食べ物は？」は通常の会話と分類される図">
+          <path fill="#f9cdd6" d="M0 0h640v520H0z"/>
+          <path d="M-10 60C120 10 200 190 330 130S560 40 650 110M-10 300c150-70 220 80 360 20s200-60 300 0M-10 470c130-60 260 50 390 0s180-40 270 10" fill="none" stroke="#e5738c" stroke-width="5"/>
+          <g transform="translate(44.8 36.4) scale(0.86)"><g font-weight="700">
+            <g transform="translate(44 44)"><path d="M28 0h244a28 28 0 0 1 28 28v36a28 28 0 0 1-28 28H50L14 112l8-21A28 28 0 0 1 0 64V28A28 28 0 0 1 28 0z" fill="#fff"/><text x="32" y="57" font-size="30" fill="#33202a">君が好き</text></g>
+            <g transform="translate(388 62)"><rect width="208" height="60" rx="30" fill="#b8324f"/><text x="104" y="40" font-size="27" fill="#fff" text-anchor="middle">愛情表現</text></g>
+            <g transform="translate(44 202)"><path d="M28 0h244a28 28 0 0 1 28 28v36a28 28 0 0 1-28 28H50L14 112l8-21A28 28 0 0 1 0 64V28A28 28 0 0 1 28 0z" fill="#fff"/><text x="32" y="57" font-size="30" fill="#33202a">好きって言って</text></g>
+            <g transform="translate(388 220)"><rect width="208" height="60" rx="30" fill="#b8324f"/><text x="104" y="40" font-size="27" fill="#fff" text-anchor="middle">愛情の要求</text></g>
+            <g transform="translate(44 360)"><path d="M28 0h254a28 28 0 0 1 28 28v36a28 28 0 0 1-28 28H50L14 112l8-21A28 28 0 0 1 0 64V28A28 28 0 0 1 28 0z" fill="#fff"/><text x="32" y="57" font-size="30" fill="#33202a">好きな食べ物は？</text></g>
+            <g transform="translate(388 378)"><rect width="208" height="60" rx="30" fill="#fff" stroke="#b8324f" stroke-width="3"/><text x="104" y="40" font-size="27" fill="#8f2039" text-anchor="middle">通常の会話</text></g>
+          </g></g>
+        </svg>
+        <div class="body">
+          <h3>ito</h3>
+          <p class="lead">言葉の意図を読み取って返事をする、癒やし系のDiscord Bot</p>
+          <p>同じ「好き」でも、ito本人に向けた言葉かどうかで意味は変わります。キーワードの一致ではなく、文の意図から判断します。</p>
+          <ul>
+            <li>発言を愛情表現、愛情の要求、通常の会話の3つに分類</li>
+            <li>意図の分類と返答を、決まった形式のJSONで一度に生成</li>
+            <li>絵文字に頼らない、短く穏やかな話し方に設定</li>
+          </ul>
+          <p class="tech">TypeScript、Node.js、discord.js、OpenAI API</p>
+          <a class="more" href="https://github.com/shin31500929/ito">GitHubで見る<span class="vh">（ito）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="/pingと送ると、眼鏡をかけたタコが「タコには心臓が3つあります。」とうんちくを返すイラスト">
+          <path fill="#3a3f9e" d="M0 0h640v520H0z"/>
+          <path d="M0 410q160-50 320-10t320-10v130H0z" fill="#2a2e7d"/>
+          <g transform="translate(38.4 31.2) scale(0.88)"><g transform="translate(40 40)"><rect width="188" height="64" rx="32" fill="#1b1e58"/><text x="94" y="43" font-size="31" font-weight="700" fill="#fff" text-anchor="middle">/ping</text></g>
+          <path d="M72 134h496a30 30 0 0 1 30 30v62a30 30 0 0 1-30 30H392l-34 38-8-38H72a30 30 0 0 1-30-30v-62a30 30 0 0 1 30-30z" fill="#fff"/>
+          <text x="320" y="207" font-size="32" font-weight="700" fill="#20234f" text-anchor="middle">タコには心臓が3つあります。</text>
+          <g fill="none" stroke="#e2604a" stroke-width="28" stroke-linecap="round"><path d="M262 408q-30 62-92 50-38-10-26-40M290 424q-14 64-70 66M350 424q14 64 70 66M378 408q30 62 92 50 38-10 26-40"/><path d="M308 430v52M334 430v52"/></g>
+          <path d="M234 372a86 78 0 0 1 172 0q0 64-40 72H274q-40-8-40-72z" fill="#f2775f"/><path d="M352 301a86 78 0 0 1 54 71q0 64-40 72h-34q44-20 44-72 0-44-24-71z" fill="#d9573f"/>
+          <circle cx="292" cy="378" r="17" fill="#fff"/><circle cx="348" cy="378" r="17" fill="#fff"/><circle cx="294" cy="376" r="8" fill="#20234f"/><circle cx="350" cy="376" r="8" fill="#20234f"/><path d="M308 408q12 10 24 0" fill="none" stroke="#20234f" stroke-width="5" stroke-linecap="round"/>
+          <path d="M308 376h24" stroke="#ffcf4d" stroke-width="5"/><g fill="none" stroke="#ffcf4d" stroke-width="5"><circle cx="292" cy="378" r="22"/><circle cx="348" cy="378" r="22"/></g></g>
+        </svg>
+        <div class="body">
+          <h3>Unchikun <span class="status team">チーム開発</span></h3>
+          <p class="lead">コマンドひとつで、うんちくを教えてくれるDiscord Bot</p>
+          <p>「/ping」と送ると、思わず人に話したくなる豆知識をAIがその場で作って返します。</p>
+          <ul>
+            <li>Discordのスラッシュコマンドに対応</li>
+            <li>先に受付だけを返し、AIの生成が終わってから本文を届けることで、Discordの応答時間の制限を回避</li>
+            <li>1〜2文の短い日本語で返すように設定</li>
+          </ul>
+          <p class="tech">Go、discordgo、OpenAI API</p>
+          <a class="more" href="https://github.com/shin31500929/UNCHIKUN">GitHubで見る<span class="vh">（Unchikun）</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="skills wrap" aria-labelledby="skills-title">
+    <h2 id="skills-title">技術</h2>
+    <dl>
+      <div><dt>モバイル</dt><dd><b>React Native、Expo、TypeScript</b>SkyShare、Atlas</dd></div>
+      <div><dt>Web</dt><dd><b>React、Next.js、React Router、TypeScript</b>Seatly、Syncle、UniThread、ももPay、Memoria</dd></div>
+      <div><dt>サーバー</dt><dd><b>Go（Gin）、NestJS、Express、FastAPI</b>SkyShare、Memoria、ももPay、Atlas、Seatly、Syncle</dd></div>
+      <div><dt>データベース</dt><dd><b>PostgreSQL、Supabase、Prisma、Cloudflare D1</b>SkyShare、Memoria、Atlas、ももPay、UniThread、Seatly、Syncle</dd></div>
+      <div><dt>ゲーム</dt><dd><b>Unity、C#、Godot</b>TOKYO DOMINION</dd></div>
+      <div><dt>AI、Bot</dt><dd><b>OpenAI API、discord.js、discordgo</b>ito、Unchikun</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="links">
+  <div class="wrap">
+    <h2>リンク</h2>
+    <ul>
+      <li><a href="https://github.com/shin31500929"><b>GitHub</b>shin31500929</a></li>
+      <li><a href="https://qiita.com/shin1770094"><b>Qiita</b>shin1770094</a></li>
+      <li><a href="https://x.com/shin1770094"><b>X</b>@shin1770094</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
