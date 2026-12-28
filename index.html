@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shin Kobayashi</title>
-<meta name="description" content="Shin Kobayashiのポートフォリオ。SkyShare、Syncle、Atlas、UniThread、Seatly、Memoriaなど11のプロダクトを紹介しています。">
+<meta name="description" content="Shin Kobayashiのポートフォリオ。SkyShare、Syncle、Atlas、UniThread、Seatly、Memoriaなど14のプロダクトを紹介しています。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 22a10 10 0 0 1 20 0z' fill='%23ffb23e'/%3E%3Cpath d='M1 22h30' stroke='%2316181d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,8 +45,13 @@
 
   <section id="products" class="products wrap" aria-labelledby="products-title">
     <h2 id="products-title">プロダクト</h2>
+    <div class="filter" role="group" aria-label="開発の形で絞り込む">
+      <button type="button" data-filter="all" aria-pressed="true">すべて <span>14</span></button>
+      <button type="button" data-filter="team" aria-pressed="false">チーム開発 <span>6</span></button>
+      <button type="button" data-filter="solo" aria-pressed="false">個人開発 <span>8</span></button>
+    </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="solo">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="早朝、昼、夕方、夜の4つの空を並べたイラスト">
           <defs>
@@ -69,7 +74,7 @@
           <g fill="#fff" font-size="28" font-weight="700" text-anchor="middle"><text x="80" y="478">早朝</text><text x="240" y="478">昼</text><text x="400" y="478">夕方</text><text x="560" y="478">夜</text></g>
         </svg>
         <div class="body">
-          <h3>SkyShare</h3>
+          <h3>SkyShare <span class="status">開発中</span></h3>
           <p class="lead">1日4つの時間帯の空を、写真で共有するSNS</p>
           <p>早朝・昼・夕方・夜。投稿できる時間を絞ることで、離れた場所にいる人どうしが同じ時間の空を見せ合えます。</p>
           <ul>
@@ -78,12 +83,12 @@
             <li>署名付きURLで、画像をストレージへ直接アップロード</li>
           </ul>
           <p class="tech">Go、Gin、PostgreSQL、React Native、Expo、Cloudflare R2</p>
-          <a class="more" href="https://github.com/shin31500929/SkyShare">GitHubで見る<span class="vh">（SkyShare）</span></a>
+          <a class="more" href="https://github.com/shin31500929/SkyShare" target="_blank" rel="noopener">GitHubで見る<span class="vh">（SkyShare、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="team">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="3つの候補日に対する4人の参加可否を並べ、全員が参加できる候補2に決まった表">
           <path fill="#f9c3dc" d="M0 0h640v520H0z"/>
@@ -108,12 +113,12 @@
             <li>活動一覧・詳細と日程調整のAPI、受付開始のDiscord投稿などを担当</li>
           </ul>
           <p class="tech">Python、FastAPI、TypeScript、React Router、Cloudflare Workers、D1</p>
-          <a class="more" href="https://github.com/Peach-Tech0927/circle_battle_stage_2026_team_a">GitHubで見る<span class="vh">（Syncle）</span></a>
+          <a class="more" href="https://github.com/Peach-Tech0927/circle_battle_stage_2026_team_a" target="_blank" rel="noopener">GitHubで見る<span class="vh">（Syncle、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="team">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="山あいの道に走行ルートと写真のピンが記録されているイラスト">
           <defs>
@@ -146,12 +151,12 @@
             <li>画面遷移の土台、投稿タイムライン、画像アップロード、記録機能のAPI接続などを担当</li>
           </ul>
           <p class="tech">TypeScript、React Native、Expo、NestJS、PostgreSQL</p>
-          <a class="more" href="https://github.com/shin31500929/Atlas">GitHubで見る<span class="vh">（Atlas）</span></a>
+          <a class="more" href="https://github.com/shin31500929/Atlas" target="_blank" rel="noopener">GitHubで見る<span class="vh">（Atlas、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="team">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="講義についての質問と、それに対する2件の返信がスレッドに並ぶ画面のイラスト">
           <path fill="#178a97" d="M0 0h640v520H0z"/>
@@ -173,12 +178,12 @@
             <li>ヘッダー、学部・学科カードと画面遷移、検索バー、レスポンシブ対応などを担当</li>
           </ul>
           <p class="tech">TypeScript、Next.js、Prisma、Supabase、Clerk、MUI</p>
-          <a class="more" href="https://github.com/momo-41/UniThread">GitHubで見る<span class="vh">（UniThread）</span></a>
+          <a class="more" href="https://github.com/momo-41/UniThread" target="_blank" rel="noopener">GitHubで見る<span class="vh">（UniThread、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="team">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="六角形のマスを3つの陣営が取り合う盤面のイラスト">
           <defs>
@@ -195,7 +200,7 @@
           <use href="#city" x="268" y="82"/><use href="#city" x="164" y="262"/><use href="#city" x="528" y="172"/><use href="#city" x="476" y="262"/><use href="#city" x="216" y="352"/><use href="#city" x="372" y="442"/>
         </svg>
         <div class="body">
-          <h3>TOKYO DOMINION <span class="status team">チーム開発</span> <span class="status">開発中</span></h3>
+          <h3>TOKYO DOMINION <span class="status team">チーム開発</span></h3>
           <p class="lead">東京の自治体どうしが競い合う、ターン制の領土拡大ゲーム</p>
           <p>経済、産業、治安など、自治体ごとに異なる数値を持たせた架空の戦略シミュレーションです。スマートフォンの横画面で遊ぶことを想定しています。</p>
           <ul>
@@ -204,12 +209,12 @@
             <li>Godotでの試作を経て、Unity 6へ移行</li>
           </ul>
           <p class="tech">C#、Unity 6、Godot</p>
-          <a class="more" href="https://github.com/shin31500929/TokyoDominion">GitHubで見る<span class="vh">（TOKYO DOMINION）</span></a>
+          <a class="more" href="https://github.com/shin31500929/TokyoDominion" target="_blank" rel="noopener">GitHubで見る<span class="vh">（TOKYO DOMINION、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="solo">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="カフェの座席図。空席は緑、利用中は赤、離席中は黄色で示されている">
           <defs>
@@ -241,12 +246,12 @@
             <li>お客さま、店員、管理者それぞれの画面を用意</li>
           </ul>
           <p class="tech">TypeScript、React、Express、Socket.IO、Prisma、SQLite</p>
-          <a class="more" href="https://github.com/shin31500929/Seatly">GitHubで見る<span class="vh">（Seatly）</span></a>
+          <a class="more" href="https://github.com/shin31500929/Seatly" target="_blank" rel="noopener">GitHubで見る<span class="vh">（Seatly、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="solo">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="開いた御朱印帳の左ページに御朱印、右ページに参拝した神社のピンが立つ地図が描かれたイラスト">
           <path fill="#c4402c" d="M0 0h640v520H0z"/>
@@ -266,7 +271,7 @@
           <circle cx="388" cy="344" r="9" fill="#2c4a44"/>
         </svg>
         <div class="body">
-          <h3>Pilgrimage Passport <span class="status">開発中</span></h3>
+          <h3>PILGRIM</h3>
           <p class="lead">御朱印とともに、参拝の軌跡を記録するWebアプリ</p>
           <p>訪れた神社や寺院、参拝した日、いただいた御朱印をまとめて残し、地図や検索でいつでも振り返れる、自分だけの御朱印帳です。</p>
           <ul>
@@ -275,12 +280,12 @@
             <li>写真は非公開で保存し、記録は本人だけが読み書きできるように制限</li>
           </ul>
           <p class="tech">TypeScript、Next.js、Tailwind CSS、Supabase、PostgreSQL、Leaflet</p>
-          <a class="more" href="https://github.com/shin31500929/Pilgrimage-Passport">GitHubで見る<span class="vh">（Pilgrimage Passport）</span></a>
+          <a class="more" href="https://github.com/shin31500929/PILGRIM" target="_blank" rel="noopener">GitHubで見る<span class="vh">（PILGRIM、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="solo">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="思い出の写真が花のように集まって、一つの花束になっているイラスト">
           <path fill="#f3c74f" d="M0 0h640v520H0z"/>
@@ -310,12 +315,12 @@
             <li>本のようにめくれるアルバムを、PDFでも保存できる</li>
           </ul>
           <p class="tech">Go、Gin、PostgreSQL、TypeScript、React、Cloudflare R2</p>
-          <a class="more" href="https://github.com/shin31500929/Memoria">GitHubで見る<span class="vh">（Memoria）</span></a>
+          <a class="more" href="https://github.com/shin31500929/Memoria" target="_blank" rel="noopener">GitHubで見る<span class="vh">（Memoria、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="team">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="おにぎりのバーコードをスマートフォンで読み取っているイラスト">
           <path fill="#e4d4ff" d="M0 0h640v520H0z"/>
@@ -344,13 +349,13 @@
             <li>バーコード読み取り、商品登録、在庫管理の画面などを担当</li>
           </ul>
           <p class="tech">TypeScript、React、Go、Gin、PostgreSQL、Supabase、Stripe</p>
-          <a class="more" href="https://github.com/peachtech-momopay/momo-Pay">GitHubで見る<span class="vh">（ももPay）</span></a>
-          <a class="sub" href="https://qiita.com/shin1770094/items/e00e290ed4392f0050d3">開発記録をQiitaで読む</a>
+          <a class="more" href="https://github.com/peachtech-momopay/momo-Pay" target="_blank" rel="noopener">GitHubで見る<span class="vh">（ももPay、新しいタブで開く）</span></a>
+          <a class="sub" href="https://qiita.com/shin1770094/items/e00e290ed4392f0050d3" target="_blank" rel="noopener">開発記録をQiitaで読む<span class="vh">（新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="solo">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="「君が好き」は愛情表現、「好きって言って」は愛情の要求、「好きな食べ物は？」は通常の会話と分類される図">
           <path fill="#f9cdd6" d="M0 0h640v520H0z"/>
@@ -374,12 +379,12 @@
             <li>絵文字に頼らない、短く穏やかな話し方に設定</li>
           </ul>
           <p class="tech">TypeScript、Node.js、discord.js、OpenAI API</p>
-          <a class="more" href="https://github.com/shin31500929/ito">GitHubで見る<span class="vh">（ito）</span></a>
+          <a class="more" href="https://github.com/shin31500929/ito" target="_blank" rel="noopener">GitHubで見る<span class="vh">（ito、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
 
-    <div class="slide">
+    <div class="slide" data-kind="team">
       <article class="card">
         <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="/pingと送ると、眼鏡をかけたタコが「タコには心臓が3つあります。」とうんちくを返すイラスト">
           <path fill="#3a3f9e" d="M0 0h640v520H0z"/>
@@ -402,7 +407,84 @@
             <li>1〜2文の短い日本語で返すように設定</li>
           </ul>
           <p class="tech">Go、discordgo、OpenAI API</p>
-          <a class="more" href="https://github.com/shin31500929/UNCHIKUN">GitHubで見る<span class="vh">（Unchikun）</span></a>
+          <a class="more" href="https://github.com/shin31500929/UNCHIKUN" target="_blank" rel="noopener">GitHubで見る<span class="vh">（Unchikun、新しいタブで開く）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide" data-kind="solo">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="足し算の関数を書いたコードがテストに合格し、「Python Lv.3」のラベルを獲得したイラスト">
+          <path fill="#b9e3d0" d="M0 0h640v520H0z"/>
+          <rect x="78" y="78" width="500" height="330" rx="24" fill="#8cc9ae"/>
+          <rect x="66" y="64" width="500" height="330" rx="24" fill="#173b33"/>
+          <g fill="#5f8c80"><circle cx="100" cy="96" r="8"/><circle cx="126" cy="96" r="8"/><circle cx="152" cy="96" r="8"/></g>
+          <g font-size="28" font-weight="700"><text x="100" y="166" fill="#ffcf6b">def<tspan fill="#fff" dx="10">add(a, b):</tspan></text><text x="144" y="214" fill="#ffcf6b">return<tspan fill="#fff" dx="10">a + b</tspan></text></g>
+          <g fill="none" stroke="#7fe0b2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="m102 282 10 10 20-22M102 340l10 10 20-22"/></g>
+          <g font-size="25" font-weight="700" fill="#d5f3e5"><text x="150" y="292">テスト1</text><text x="150" y="350">テスト2</text></g>
+          <g transform="translate(336 296)"><rect width="250" height="148" rx="24" fill="#fff"/><text x="125" y="58" font-size="26" font-weight="700" fill="#1c6b50" text-anchor="middle">正解！</text><rect x="25" y="78" width="200" height="50" rx="25" fill="#ffb23e"/><text x="125" y="112" font-size="25" font-weight="700" fill="#16181d" text-anchor="middle">Python Lv.3</text></g>
+        </svg>
+        <div class="body">
+          <h3>CodeMate <span class="status">開発中</span></h3>
+          <p class="lead">AIがつくる問題を解きながら、プログラミングを学べるWebアプリ</p>
+          <p>言語とレベルを選ぶとAIが問題を生成します。正解すると、その言語とレベルのラベルを獲得できます。</p>
+          <ul>
+            <li>16の言語と5段階のレベルに対応</li>
+            <li>提出されたコードを、インターネットにつながらない使い捨ての仮想マシンで実行して自動採点</li>
+            <li>問題は自分が正解すると公開され、ほかの人も解けるようになる</li>
+          </ul>
+          <p class="tech">TypeScript、Next.js、PostgreSQL、Drizzle ORM、Claude API、Vercel Sandbox</p>
+          <a class="more" href="https://github.com/shin31500929/generate-assignment" target="_blank" rel="noopener">GitHubで見る<span class="vh">（CodeMate、新しいタブで開く）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide" data-kind="solo">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="表に「apple」、下に「りんご」と書かれた単語カードを重ねたイラスト">
+          <path fill="#f4dfb8" d="M0 0h640v520H0z"/>
+          <rect x="150" y="96" width="380" height="250" rx="26" fill="#cf9b48" transform="rotate(7 340 221)"/>
+          <rect x="140" y="96" width="380" height="250" rx="26" fill="#e7c17f" transform="rotate(3 330 221)"/>
+          <rect x="126" y="100" width="380" height="250" rx="26" fill="#fff"/>
+          <g text-anchor="middle" font-weight="700"><text x="316" y="222" font-size="60" fill="#3a2a10">apple</text><path d="M236 256h160" stroke="#e7c17f" stroke-width="5" stroke-linecap="round"/><text x="316" y="308" font-size="32" fill="#8a5f1b">りんご</text></g>
+          <g fill="none" stroke="#3a2a10" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M216 436h-52m18-18-18 18 18 18M424 436h52m-18-18 18 18-18 18"/></g>
+          <g fill="#cf9b48"><circle cx="284" cy="436" r="9"/><circle cx="320" cy="436" r="9" fill="#3a2a10"/><circle cx="356" cy="436" r="9"/></g>
+        </svg>
+        <div class="body">
+          <h3>WordDeck</h3>
+          <p class="lead">覚えたい単語を登録して、カードで学べる単語帳アプリ</p>
+          <p>単語と意味、メモを自分で登録し、フラッシュカードをめくりながら覚えられます。</p>
+          <ul>
+            <li>クリックでカードの表と裏を切り替え</li>
+            <li>カードの順番をシャッフルして学習</li>
+            <li>ログインなしで使え、単語はブラウザに保存</li>
+          </ul>
+          <p class="tech">JavaScript、React</p>
+          <a class="more" href="https://github.com/shin31500929/WrodDeck" target="_blank" rel="noopener">GitHubで見る<span class="vh">（WordDeck、新しいタブで開く）</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="slide" data-kind="solo">
+      <article class="card">
+        <svg class="art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="チェックマークのロゴと、勤務日に色を付けたカレンダーのイラスト">
+          <path fill="#c4d8ee" d="M0 0h640v520H0z"/>
+          <rect x="88" y="76" width="488" height="376" rx="26" fill="#9dbbda"/>
+          <rect x="76" y="62" width="488" height="376" rx="26" fill="#fff"/>
+          <rect x="112" y="94" width="56" height="56" rx="14" fill="#24405f"/><path d="m127 123 10 10 19-22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="186" y="133" font-size="32" font-weight="700" fill="#24405f">WorkShift</text>
+          <rect x="112" y="186" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="174" y="186" width="48" height="44" rx="10" fill="#24405f"/><rect x="236" y="186" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="298" y="186" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="360" y="186" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="422" y="186" width="48" height="44" rx="10" fill="#8fb8e0"/><rect x="484" y="186" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="112" y="244" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="174" y="244" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="236" y="244" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="298" y="244" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="360" y="244" width="48" height="44" rx="10" fill="#24405f"/><rect x="422" y="244" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="484" y="244" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="112" y="302" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="174" y="302" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="236" y="302" width="48" height="44" rx="10" fill="#24405f"/><rect x="298" y="302" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="360" y="302" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="422" y="302" width="48" height="44" rx="10" fill="#8fb8e0"/><rect x="484" y="302" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="112" y="360" width="48" height="44" rx="10" fill="#8fb8e0"/><rect x="174" y="360" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="236" y="360" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="298" y="360" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="360" y="360" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="422" y="360" width="48" height="44" rx="10" fill="#e8eef5"/><rect x="484" y="360" width="48" height="44" rx="10" fill="#e8eef5"/>
+        </svg>
+        <div class="body">
+          <h3>WorkShift</h3>
+          <p class="lead">シフトの確認から打刻、連絡までをまとめるアプリの構想</p>
+          <p>アイコンと画面のイメージまで作成しました。開発はこれから始めます。</p>
+          <ul>
+            <li>カレンダーでのシフトの確認と、出勤の打刻</li>
+            <li>代わりに入れる人の募集</li>
+            <li>チャットとお知らせ</li>
+          </ul>
+          <a class="more" href="https://github.com/shin31500929/WorkShift" target="_blank" rel="noopener">GitHubで見る<span class="vh">（WorkShift、新しいタブで開く）</span></a>
         </div>
       </article>
     </div>
@@ -412,11 +494,11 @@
     <h2 id="skills-title">技術</h2>
     <dl>
       <div><dt>モバイル</dt><dd><b>React Native、Expo、TypeScript</b>SkyShare、Atlas</dd></div>
-      <div><dt>Web</dt><dd><b>React、Next.js、React Router、TypeScript</b>Seatly、Syncle、UniThread、ももPay、Memoria、Pilgrimage Passport</dd></div>
+      <div><dt>Web</dt><dd><b>React、Next.js、React Router、TypeScript</b>Seatly、Syncle、UniThread、ももPay、Memoria、PILGRIM、CodeMate、WordDeck</dd></div>
       <div><dt>サーバー</dt><dd><b>Go（Gin）、NestJS、Express、FastAPI</b>SkyShare、Memoria、ももPay、Atlas、Seatly、Syncle</dd></div>
-      <div><dt>データベース</dt><dd><b>PostgreSQL、Supabase、Prisma、Cloudflare D1</b>SkyShare、Memoria、Atlas、ももPay、UniThread、Pilgrimage Passport、Seatly、Syncle</dd></div>
+      <div><dt>データベース</dt><dd><b>PostgreSQL、Supabase、Prisma、Cloudflare D1</b>SkyShare、Memoria、Atlas、ももPay、UniThread、PILGRIM、Seatly、Syncle、CodeMate</dd></div>
       <div><dt>ゲーム</dt><dd><b>Unity、C#、Godot</b>TOKYO DOMINION</dd></div>
-      <div><dt>AI、Bot</dt><dd><b>OpenAI API、discord.js、discordgo</b>ito、Unchikun</dd></div>
+      <div><dt>AI、Bot</dt><dd><b>OpenAI API、Claude API、discord.js、discordgo</b>ito、Unchikun、CodeMate</dd></div>
     </dl>
   </section>
 </main>
@@ -425,9 +507,9 @@
   <div class="wrap">
     <h2>リンク</h2>
     <ul>
-      <li><a href="https://github.com/shin31500929"><b>GitHub</b>shin31500929</a></li>
-      <li><a href="https://qiita.com/shin1770094"><b>Qiita</b>shin1770094</a></li>
-      <li><a href="https://x.com/shin1770094"><b>X</b>@shin1770094</a></li>
+      <li><a href="https://github.com/shin31500929" target="_blank" rel="noopener"><b>GitHub</b>shin31500929<span class="vh">（新しいタブで開く）</span></a></li>
+      <li><a href="https://qiita.com/shin1770094" target="_blank" rel="noopener"><b>Qiita</b>shin1770094<span class="vh">（新しいタブで開く）</span></a></li>
+      <li><a href="https://x.com/shin1770094" target="_blank" rel="noopener"><b>X</b>@shin1770094<span class="vh">（新しいタブで開く）</span></a></li>
     </ul>
   </div>
 </footer>
